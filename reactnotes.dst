@@ -1,0 +1,37 @@
+what is React?
+React is a powerfull framework,used to create a dynamic and single page web-applications
+
+EX:myntra,flipkart,rapido
+React is introduced by facebook
+
+React using the languages are javascript and XML
+
+Tools or softwares needed:
+1.vs code or ecllipse
+2. download and install node
+3.install React
+
+How to create and run a react project:
+------------------------------------------------------------------------------------------------------------------------------------
+1. open the folder through vs code
+2. open the terminal in vs code and the instaled version of node 
+   for that we aare using the command is node --version
+3. npm create vite@latest (this command you supposed to type in the terminal)
+   3.0  Give the project name (Ex:kluerp)
+   3.1 select the framework.....select the react framework
+   3.2 select the language......select javascript language
+4. change your path to the current working project for that we are using the command is:cd kluerp(cd signletab)
+
+5.install all pachages needed to run a reat project
+           npm install 
+6. to run the react application:
+    npm run dav
+    ----------------------------------------------------------------------------------------------------------------------- 
+    What is a component in react?
+    components are the building blocks of any project
+    and the components are mutable
+    for every project we may create more than one component
+    components are saved with the extension .jsx
+ex:Student.jsx
+Faculty.jsx
+first letter in the component must be uppercase

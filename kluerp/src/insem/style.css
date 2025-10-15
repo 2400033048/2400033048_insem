@@ -1,0 +1,8 @@
+body {
+  background-color: lightblue;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+git add style.css
+git commit -m "Updated base font style"
